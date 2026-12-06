@@ -74,7 +74,15 @@
             "key": "└ └󰞷 ",
             "keyColor": "yellow"
         },
+        {
+            "type": "custom",
+            "format": "\u001b[90m└────────────────────────────────────────────────────┘"
+        },
         "break",
+        {
+            "type": "custom",
+            "format": "\u001b[90m┌─────────────────Desktop Environment────────────────┐"
+        },
         {
             "type": "de",
             "key": "󰧨  DE",
